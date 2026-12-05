@@ -549,3 +549,30 @@ footer { min-height: 100px; display: flex; justify-content: space-between; align
   .stack-route { gap: 10px; font-size: .58rem; }
   .stack-route span { padding: 7px 9px; }
 }
+
+
+/* Echoes of the Desert — playable project feature with a photographic cover. */
+.echoes-feature { margin-bottom: 64px; }
+.echoes-feature .project-art.echoes-art { min-height: 0; padding: 0; background: #211811; }
+.echoes-cover-link { position: relative; display: block; flex: 1; min-height: 520px; overflow: hidden; isolation: isolate; }
+.echoes-cover-link img { display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; object-position: center; filter: saturate(.88) contrast(1.04); transition: transform 700ms cubic-bezier(.2,.7,.2,1), filter 400ms ease; }
+.echoes-cover-link::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(20,17,14,.08) 20%, rgba(20,17,14,.08) 42%, rgba(20,17,14,.78) 100%); pointer-events: none; }
+.echoes-cover-link:hover img, .echoes-cover-link:focus-visible img { transform: scale(1.045); filter: saturate(1.08) contrast(1.05); }
+.echoes-cover-overlay { position: absolute; z-index: 2; inset: auto 28px 28px; display: flex; justify-content: flex-end; color: #fff; font: .68rem/1.4 var(--mono); letter-spacing: .12em; }
+.echoes-cover-overlay b { display: inline-grid; place-items: center; width: 34px; height: 34px; margin-left: 12px; border: 1px solid rgba(255,255,255,.65); border-radius: 50%; font-size: 1rem; font-weight: 400; }
+.echoes-art figcaption { padding: 14px 22px 18px; margin: 0; color: rgba(255,255,255,.72); font-size: .58rem; }
+.echoes-art figcaption a { color: inherit; text-underline-offset: 3px; }
+.echoes-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; margin-top: 28px; }
+.echoes-actions .btn { margin: 0; }
+.echoes-actions .text-link { margin: 0; }
+@media (max-width: 760px) {
+  .echoes-feature { margin-bottom: 40px; }
+  .echoes-feature .project-art.echoes-art { min-height: 0; }
+  .echoes-cover-link, .echoes-cover-link img { min-height: 420px; }
+  .echoes-cover-overlay { inset: auto 20px 22px; }
+  .echoes-art figcaption { padding-inline: 18px; }
+}
+@media (max-width: 420px) {
+  .echoes-cover-link, .echoes-cover-link img { min-height: 340px; }
+  .echoes-actions { gap: 16px; }
+}

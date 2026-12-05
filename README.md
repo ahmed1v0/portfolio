@@ -12,7 +12,7 @@ Open http://127.0.0.1:8081/. The files also work directly from disk; live GitHub
 
 ## Experience
 
-- Echoes of the Desert: featured playable browser game, hosted separately on GitHub Pages at https://ahmed1v0.github.io/echoes-desert/; the portfolio links directly to the game and its source repository.
+- Echoes of the Desert: featured playable browser game, hosted separately on GitHub Pages at https://ahmed1v0.github.io/echoes-desert/; the portfolio features a Wadi Rum photo cover that opens the game, a primary Play the game action, a secondary source link, and photo attribution.
 - Living Blueprint: choose Interview Intelligence, LeadAtlas, or DefleX and explore their documented interface, system, and intelligence layers.
 - Nine filterable projects, differentiated concept artwork, native expandable engineering notes, and preserved repository links.
 - Editorial story, connected career timeline, illustrated technical ecosystem, achievements, and contact.
